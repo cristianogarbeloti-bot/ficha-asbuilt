@@ -66,8 +66,8 @@ input:focus,textarea:focus,button:focus-visible{outline:2px solid var(--navy);ou
 <body>
 <div class="wrap">
 <header>
-<h1>Ficha de campo · Formação de conectividade / AS-BUILT</h1>
-<div class="sub">Preencha durante a formação. No fim, gere o PDF e envie para a supervisão.</div>
+<h1>Ficha de campo · Formatação de conectividade / AS-BUILT</h1>
+<div class="sub">Preencha durante a formatação. No fim, gere o PDF e envie para a supervisão.</div>
 <div class="saved" id="saved"></div>
 </header>
 <div id="banner"></div>
@@ -277,7 +277,7 @@ function gerarPDF(){
   const dt = S.data ? S.data.split('-').reverse().join('/') : '';
   let y = 15;
   d.setFont('helvetica','bold'); d.setFontSize(13); d.setTextColor(...navy);
-  d.text('FICHA DE CAMPO - FORMAÇÃO DE CONECTIVIDADE / AS-BUILT', M, y);
+  d.text('FICHA DE CAMPO - FORMATAÇÃO DE CONECTIVIDADE / AS-BUILT', M, y);
   d.setFont('helvetica','normal'); d.setFontSize(8.5); d.setTextColor(70);
   y += 5; d.text(d.splitTextToSize(['Projeto FTTA-CTA-'+(S.projeto||'___'), S.condominio, S.endereco].filter(Boolean).join(' · '), PW-2*M), M, y);
   y += 4;
